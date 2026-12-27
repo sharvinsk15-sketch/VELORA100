@@ -1,0 +1,21 @@
+## iPhone and iPad (iOS)
+VELORA runs on iOS as a web app. No App Store download is needed.
+
+### Install
+1. Open https://chatcenter.edgeone.dev/ in **Safari**.
+2. Tap the **Share** button (you may need to tap **⋯** first).
+3. Tap **Add to Home Screen**. If you see **Open as Web App**, keep it on.
+4. Tap **Add**, then open VELORA from your Home Screen.
+
+### Permissions
+Allow **microphone** access to record voice messages. Calls open in Jitsi Meet, which may ask for camera and microphone access.
+
+### Good to know
+- The `.apk` and `.aab` files do not work on iOS.
+- Push notifications are not available yet.
+- You may need to log in again in the Home Screen app.
+
+### Problems?
+- **No "Add to Home Screen":** make sure you are using Safari.
+- **Microphone not working:** check microphone permission in your iPhone settings.
+- **Old version showing:** close VELORA fully and open it again.
